@@ -204,7 +204,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onStartAuth, onNavigat
                         </div>
                     </div>
                     <p className="text-xs text-text-secondary/50">
-                        &copy; {new Date().getFullYear()} Desenvolvido com ❤️ por <a href="https://github.com/Professor-AndreAlmeida" target="_blank" rel="noopener noreferrer" className="hover:text-primary underline">Professor André Almeida</a>.
+                        &copy; {new Date().getFullYear()} Desenvolvido  por <a href="Michel Santos" target="_blank" rel="noopener noreferrer" className="hover:text-primary underline">Michel Santos</a>.
                         <br/>
                         Distribuído sob licença MIT.
                     </p>

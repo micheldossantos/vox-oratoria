@@ -29,7 +29,7 @@ export const LegalLayout: React.FC<LegalLayoutProps> = ({ children, onBack }) =>
 
             <footer className="border-t border-border py-8">
                 <div className="container mx-auto px-4 text-center text-sm text-text-secondary">
-                    <p>&copy; {new Date().getFullYear()} vOx Oratória. Desenvolvido por <a href="https://github.com/Professor-AndreAlmeida" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Professor André Almeida</a>.</p>
+                    <p>&copy; {new Date().getFullYear()} vOx Oratória. Desenvolvido por <a href="Michel Santos" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Michel Santos</a>.</p>
                 </div>
             </footer>
         </div>

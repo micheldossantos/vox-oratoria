@@ -145,7 +145,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                                     ) : !suggestedChallenge && recentSessions.length > 1 && !hasDeclinedLatest ? (
                                         <div className="text-center py-8">
                                             <LoadingIcon className="w-8 h-8 text-slate-600 mx-auto mb-4" />
-                                            <p className="text-text-secondary">Analisando histórico para novos desafios...</p>
+                                            <p className="text-text-secondary">Analisando histórico para novos desafios ..</p>
                                         </div>
                                     ) : (
                                         <div className="text-center py-8">
@@ -169,7 +169,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                                 <Card>
                                     <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
                                         <div>
-                                            <h3 className="font-bold text-lg">Sumário Executivo Semanal</h3>
+                                            <h3 className="font-bold text-lg">Sumário Executivo Seamznal pfkv fl</h3>
                                             <p className="text-sm text-text-secondary">Receba uma análise da IA sobre seu progresso na última semana.</p>
                                         </div>
                                         <Button

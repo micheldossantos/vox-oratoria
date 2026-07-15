@@ -64,4 +64,4 @@ Contribuições são muito bem-vindas!
 
 ---
 
-**Licença MIT** - Desenvolvido por [Professor André Almeida](https://github.com/Professor-AndreAlmeida)
+**Licença MIT** - Desenvolvido por Michel Santos

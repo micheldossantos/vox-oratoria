@@ -2,7 +2,7 @@
 
 **Versão:** 3.0 (Versão de Lançamento)
 **Data:** 27 de Outubro de 2024
-**Autor:** Professor André Almeida & Equipe de Engenharia Open Source
+**Autor:** Michel Santos & Equipe de Engenharia Open Source
 
 ## 1. Visão Geral do Produto
 
